@@ -2,4 +2,4 @@ This is the main file
 This is a test file
 The core development work will be located here
 
-A new feature has been added: correct bug
+All current bugs have been fixed
