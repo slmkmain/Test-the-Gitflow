@@ -1,3 +1,5 @@
 This is the main file
 This is a test file
 The core development work will be located here
+
+A new feature has been added: test
